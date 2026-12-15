@@ -1,0 +1,50 @@
+[
+ {
+  "id": "mimic-iv",
+  "name": "MIMIC-IV",
+  "version": "v3.x",
+  "origin": "Beth Israel Deaconess Medical Center, США",
+  "patients": 50000,
+  "features": 120,
+  "circulatoryRate": 0.11,
+  "respiratoryRate": 0.14,
+  "testN": 9000,
+  "placeholder": true
+ },
+ {
+  "id": "eicu",
+  "name": "eICU-CRD",
+  "version": "v2.0",
+  "origin": "Многоцентровая база, США",
+  "patients": 140000,
+  "features": 110,
+  "circulatoryRate": 0.09,
+  "respiratoryRate": 0.12,
+  "testN": 14000,
+  "placeholder": true
+ },
+ {
+  "id": "hirid",
+  "name": "HiRID",
+  "version": "v1.1.1",
+  "origin": "Университетская больница Берна, Швейцария",
+  "patients": 33000,
+  "features": 130,
+  "circulatoryRate": 0.13,
+  "respiratoryRate": 0.16,
+  "testN": 3000,
+  "placeholder": true
+ },
+ {
+  "id": "amsterdamumcdb",
+  "name": "AmsterdamUMCdb",
+  "version": "v1.0.2",
+  "origin": "Amsterdam UMC, Нидерланды",
+  "patients": 23000,
+  "features": 105,
+  "circulatoryRate": 0.1,
+  "respiratoryRate": 0.13,
+  "testN": 4000,
+  "placeholder": true
+ }
+]

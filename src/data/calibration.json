@@ -1,0 +1,464 @@
+{
+ "circulatory": {
+  "before": {
+   "points": [
+    {
+     "predicted": 0.05,
+     "observed": 0.062
+    },
+    {
+     "predicted": 0.15,
+     "observed": 0.134
+    },
+    {
+     "predicted": 0.25,
+     "observed": 0.173
+    },
+    {
+     "predicted": 0.35,
+     "observed": 0.248
+    },
+    {
+     "predicted": 0.45,
+     "observed": 0.321
+    },
+    {
+     "predicted": 0.55,
+     "observed": 0.359
+    },
+    {
+     "predicted": 0.65,
+     "observed": 0.425
+    },
+    {
+     "predicted": 0.75,
+     "observed": 0.503
+    },
+    {
+     "predicted": 0.85,
+     "observed": 0.561
+    },
+    {
+     "predicted": 0.95,
+     "observed": 0.617
+    }
+   ],
+   "ece": 0.071,
+   "brier": 0.121
+  },
+  "after": {
+   "points": [
+    {
+     "predicted": 0.05,
+     "observed": 0.05
+    },
+    {
+     "predicted": 0.15,
+     "observed": 0.165
+    },
+    {
+     "predicted": 0.25,
+     "observed": 0.259
+    },
+    {
+     "predicted": 0.35,
+     "observed": 0.365
+    },
+    {
+     "predicted": 0.45,
+     "observed": 0.455
+    },
+    {
+     "predicted": 0.55,
+     "observed": 0.539
+    },
+    {
+     "predicted": 0.65,
+     "observed": 0.634
+    },
+    {
+     "predicted": 0.75,
+     "observed": 0.738
+    },
+    {
+     "predicted": 0.85,
+     "observed": 0.848
+    },
+    {
+     "predicted": 0.95,
+     "observed": 0.967
+    }
+   ],
+   "ece": 0.021,
+   "brier": 0.098
+  },
+  "alarmCurve": [
+   {
+    "threshold": 0.05,
+    "alarmsPerPatientDay": 12.806,
+    "sensitivity": 0.957,
+    "ppv": 0.117,
+    "leadTimeHours": 7.33
+   },
+   {
+    "threshold": 0.1,
+    "alarmsPerPatientDay": 11.404,
+    "sensitivity": 0.936,
+    "ppv": 0.149,
+    "leadTimeHours": 7.109
+   },
+   {
+    "threshold": 0.15,
+    "alarmsPerPatientDay": 10.092,
+    "sensitivity": 0.91,
+    "ppv": 0.18,
+    "leadTimeHours": 6.864
+   },
+   {
+    "threshold": 0.2,
+    "alarmsPerPatientDay": 8.869,
+    "sensitivity": 0.881,
+    "ppv": 0.209,
+    "leadTimeHours": 6.601
+   },
+   {
+    "threshold": 0.25,
+    "alarmsPerPatientDay": 7.735,
+    "sensitivity": 0.848,
+    "ppv": 0.238,
+    "leadTimeHours": 6.325
+   },
+   {
+    "threshold": 0.3,
+    "alarmsPerPatientDay": 6.688,
+    "sensitivity": 0.812,
+    "ppv": 0.266,
+    "leadTimeHours": 6.038
+   },
+   {
+    "threshold": 0.35,
+    "alarmsPerPatientDay": 5.727,
+    "sensitivity": 0.775,
+    "ppv": 0.294,
+    "leadTimeHours": 5.741
+   },
+   {
+    "threshold": 0.4,
+    "alarmsPerPatientDay": 4.851,
+    "sensitivity": 0.734,
+    "ppv": 0.321,
+    "leadTimeHours": 5.435
+   },
+   {
+    "threshold": 0.45,
+    "alarmsPerPatientDay": 4.058,
+    "sensitivity": 0.692,
+    "ppv": 0.348,
+    "leadTimeHours": 5.122
+   },
+   {
+    "threshold": 0.5,
+    "alarmsPerPatientDay": 3.347,
+    "sensitivity": 0.648,
+    "ppv": 0.375,
+    "leadTimeHours": 4.801
+   },
+   {
+    "threshold": 0.55,
+    "alarmsPerPatientDay": 2.717,
+    "sensitivity": 0.602,
+    "ppv": 0.401,
+    "leadTimeHours": 4.474
+   },
+   {
+    "threshold": 0.6,
+    "alarmsPerPatientDay": 2.165,
+    "sensitivity": 0.554,
+    "ppv": 0.427,
+    "leadTimeHours": 4.141
+   },
+   {
+    "threshold": 0.65,
+    "alarmsPerPatientDay": 1.69,
+    "sensitivity": 0.505,
+    "ppv": 0.453,
+    "leadTimeHours": 3.803
+   },
+   {
+    "threshold": 0.7,
+    "alarmsPerPatientDay": 1.29,
+    "sensitivity": 0.454,
+    "ppv": 0.479,
+    "leadTimeHours": 3.459
+   },
+   {
+    "threshold": 0.75,
+    "alarmsPerPatientDay": 0.963,
+    "sensitivity": 0.402,
+    "ppv": 0.505,
+    "leadTimeHours": 3.11
+   },
+   {
+    "threshold": 0.8,
+    "alarmsPerPatientDay": 0.706,
+    "sensitivity": 0.348,
+    "ppv": 0.53,
+    "leadTimeHours": 2.756
+   },
+   {
+    "threshold": 0.85,
+    "alarmsPerPatientDay": 0.516,
+    "sensitivity": 0.293,
+    "ppv": 0.555,
+    "leadTimeHours": 2.399
+   },
+   {
+    "threshold": 0.9,
+    "alarmsPerPatientDay": 0.388,
+    "sensitivity": 0.237,
+    "ppv": 0.58,
+    "leadTimeHours": 2.036
+   },
+   {
+    "threshold": 0.95,
+    "alarmsPerPatientDay": 0.319,
+    "sensitivity": 0.179,
+    "ppv": 0.605,
+    "leadTimeHours": 1.67
+   }
+  ],
+  "n": 9000,
+  "placeholder": true
+ },
+ "respiratory": {
+  "before": {
+   "points": [
+    {
+     "predicted": 0.05,
+     "observed": 0.052
+    },
+    {
+     "predicted": 0.15,
+     "observed": 0.129
+    },
+    {
+     "predicted": 0.25,
+     "observed": 0.192
+    },
+    {
+     "predicted": 0.35,
+     "observed": 0.236
+    },
+    {
+     "predicted": 0.45,
+     "observed": 0.318
+    },
+    {
+     "predicted": 0.55,
+     "observed": 0.365
+    },
+    {
+     "predicted": 0.65,
+     "observed": 0.434
+    },
+    {
+     "predicted": 0.75,
+     "observed": 0.49
+    },
+    {
+     "predicted": 0.85,
+     "observed": 0.564
+    },
+    {
+     "predicted": 0.95,
+     "observed": 0.615
+    }
+   ],
+   "ece": 0.083,
+   "brier": 0.134
+  },
+  "after": {
+   "points": [
+    {
+     "predicted": 0.05,
+     "observed": 0.053
+    },
+    {
+     "predicted": 0.15,
+     "observed": 0.148
+    },
+    {
+     "predicted": 0.25,
+     "observed": 0.246
+    },
+    {
+     "predicted": 0.35,
+     "observed": 0.343
+    },
+    {
+     "predicted": 0.45,
+     "observed": 0.442
+    },
+    {
+     "predicted": 0.55,
+     "observed": 0.546
+    },
+    {
+     "predicted": 0.65,
+     "observed": 0.66
+    },
+    {
+     "predicted": 0.75,
+     "observed": 0.759
+    },
+    {
+     "predicted": 0.85,
+     "observed": 0.854
+    },
+    {
+     "predicted": 0.95,
+     "observed": 0.936
+    }
+   ],
+   "ece": 0.027,
+   "brier": 0.109
+  },
+  "alarmCurve": [
+   {
+    "threshold": 0.05,
+    "alarmsPerPatientDay": 11.525,
+    "sensitivity": 0.957,
+    "ppv": 0.117,
+    "leadTimeHours": 7.33
+   },
+   {
+    "threshold": 0.1,
+    "alarmsPerPatientDay": 10.263,
+    "sensitivity": 0.936,
+    "ppv": 0.149,
+    "leadTimeHours": 7.109
+   },
+   {
+    "threshold": 0.15,
+    "alarmsPerPatientDay": 9.082,
+    "sensitivity": 0.91,
+    "ppv": 0.18,
+    "leadTimeHours": 6.864
+   },
+   {
+    "threshold": 0.2,
+    "alarmsPerPatientDay": 7.982,
+    "sensitivity": 0.881,
+    "ppv": 0.209,
+    "leadTimeHours": 6.601
+   },
+   {
+    "threshold": 0.25,
+    "alarmsPerPatientDay": 6.961,
+    "sensitivity": 0.848,
+    "ppv": 0.238,
+    "leadTimeHours": 6.325
+   },
+   {
+    "threshold": 0.3,
+    "alarmsPerPatientDay": 6.019,
+    "sensitivity": 0.812,
+    "ppv": 0.266,
+    "leadTimeHours": 6.038
+   },
+   {
+    "threshold": 0.35,
+    "alarmsPerPatientDay": 5.154,
+    "sensitivity": 0.775,
+    "ppv": 0.294,
+    "leadTimeHours": 5.741
+   },
+   {
+    "threshold": 0.4,
+    "alarmsPerPatientDay": 4.365,
+    "sensitivity": 0.734,
+    "ppv": 0.321,
+    "leadTimeHours": 5.435
+   },
+   {
+    "threshold": 0.45,
+    "alarmsPerPatientDay": 3.652,
+    "sensitivity": 0.692,
+    "ppv": 0.348,
+    "leadTimeHours": 5.122
+   },
+   {
+    "threshold": 0.5,
+    "alarmsPerPatientDay": 3.012,
+    "sensitivity": 0.648,
+    "ppv": 0.375,
+    "leadTimeHours": 4.801
+   },
+   {
+    "threshold": 0.55,
+    "alarmsPerPatientDay": 2.445,
+    "sensitivity": 0.602,
+    "ppv": 0.401,
+    "leadTimeHours": 4.474
+   },
+   {
+    "threshold": 0.6,
+    "alarmsPerPatientDay": 1.948,
+    "sensitivity": 0.554,
+    "ppv": 0.427,
+    "leadTimeHours": 4.141
+   },
+   {
+    "threshold": 0.65,
+    "alarmsPerPatientDay": 1.521,
+    "sensitivity": 0.505,
+    "ppv": 0.453,
+    "leadTimeHours": 3.803
+   },
+   {
+    "threshold": 0.7,
+    "alarmsPerPatientDay": 1.161,
+    "sensitivity": 0.454,
+    "ppv": 0.479,
+    "leadTimeHours": 3.459
+   },
+   {
+    "threshold": 0.75,
+    "alarmsPerPatientDay": 0.867,
+    "sensitivity": 0.402,
+    "ppv": 0.505,
+    "leadTimeHours": 3.11
+   },
+   {
+    "threshold": 0.8,
+    "alarmsPerPatientDay": 0.635,
+    "sensitivity": 0.348,
+    "ppv": 0.53,
+    "leadTimeHours": 2.756
+   },
+   {
+    "threshold": 0.85,
+    "alarmsPerPatientDay": 0.464,
+    "sensitivity": 0.293,
+    "ppv": 0.555,
+    "leadTimeHours": 2.399
+   },
+   {
+    "threshold": 0.9,
+    "alarmsPerPatientDay": 0.35,
+    "sensitivity": 0.237,
+    "ppv": 0.58,
+    "leadTimeHours": 2.036
+   },
+   {
+    "threshold": 0.95,
+    "alarmsPerPatientDay": 0.287,
+    "sensitivity": 0.179,
+    "ppv": 0.605,
+    "leadTimeHours": 1.67
+   }
+  ],
+  "n": 9000,
+  "placeholder": true
+ }
+}

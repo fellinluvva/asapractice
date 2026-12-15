@@ -1,0 +1,578 @@
+[
+ {
+  "modelId": "lr",
+  "outcome": "circulatory",
+  "trainOn": "mimic-iv",
+  "testOn": "mimic-iv",
+  "auroc": 0.756,
+  "auprc": 0.297,
+  "ece": 0.032,
+  "brier": 0.137,
+  "ci95": {
+   "auroc": [
+    0.739,
+    0.773
+   ]
+  },
+  "n": 9000,
+  "placeholder": true
+ },
+ {
+  "modelId": "xgb",
+  "outcome": "circulatory",
+  "trainOn": "mimic-iv",
+  "testOn": "mimic-iv",
+  "auroc": 0.794,
+  "auprc": 0.312,
+  "ece": 0.043,
+  "brier": 0.116,
+  "ci95": {
+   "auroc": [
+    0.78,
+    0.808
+   ]
+  },
+  "n": 9000,
+  "placeholder": true
+ },
+ {
+  "modelId": "gru",
+  "outcome": "circulatory",
+  "trainOn": "mimic-iv",
+  "testOn": "mimic-iv",
+  "auroc": 0.815,
+  "auprc": 0.333,
+  "ece": 0.067,
+  "brier": 0.111,
+  "ci95": {
+   "auroc": [
+    0.803,
+    0.827
+   ]
+  },
+  "n": 9000,
+  "placeholder": true
+ },
+ {
+  "modelId": "transformer",
+  "outcome": "circulatory",
+  "trainOn": "mimic-iv",
+  "testOn": "mimic-iv",
+  "auroc": 0.824,
+  "auprc": 0.353,
+  "ece": 0.062,
+  "brier": 0.102,
+  "ci95": {
+   "auroc": [
+    0.81,
+    0.838
+   ]
+  },
+  "n": 9000,
+  "placeholder": true
+ },
+ {
+  "modelId": "lr",
+  "outcome": "circulatory",
+  "trainOn": "eicu",
+  "testOn": "eicu",
+  "auroc": 0.757,
+  "auprc": 0.297,
+  "ece": 0.028,
+  "brier": 0.131,
+  "ci95": {
+   "auroc": [
+    0.741,
+    0.773
+   ]
+  },
+  "n": 14000,
+  "placeholder": true
+ },
+ {
+  "modelId": "xgb",
+  "outcome": "circulatory",
+  "trainOn": "eicu",
+  "testOn": "eicu",
+  "auroc": 0.792,
+  "auprc": 0.327,
+  "ece": 0.051,
+  "brier": 0.118,
+  "ci95": {
+   "auroc": [
+    0.779,
+    0.805
+   ]
+  },
+  "n": 14000,
+  "placeholder": true
+ },
+ {
+  "modelId": "gru",
+  "outcome": "circulatory",
+  "trainOn": "eicu",
+  "testOn": "eicu",
+  "auroc": 0.805,
+  "auprc": 0.337,
+  "ece": 0.054,
+  "brier": 0.11,
+  "ci95": {
+   "auroc": [
+    0.792,
+    0.818
+   ]
+  },
+  "n": 14000,
+  "placeholder": true
+ },
+ {
+  "modelId": "transformer",
+  "outcome": "circulatory",
+  "trainOn": "eicu",
+  "testOn": "eicu",
+  "auroc": 0.816,
+  "auprc": 0.331,
+  "ece": 0.063,
+  "brier": 0.104,
+  "ci95": {
+   "auroc": [
+    0.802,
+    0.83
+   ]
+  },
+  "n": 14000,
+  "placeholder": true
+ },
+ {
+  "modelId": "lr",
+  "outcome": "circulatory",
+  "trainOn": "hirid",
+  "testOn": "hirid",
+  "auroc": 0.773,
+  "auprc": 0.297,
+  "ece": 0.036,
+  "brier": 0.124,
+  "ci95": {
+   "auroc": [
+    0.754,
+    0.792
+   ]
+  },
+  "n": 3000,
+  "placeholder": true
+ },
+ {
+  "modelId": "xgb",
+  "outcome": "circulatory",
+  "trainOn": "hirid",
+  "testOn": "hirid",
+  "auroc": 0.81,
+  "auprc": 0.334,
+  "ece": 0.049,
+  "brier": 0.114,
+  "ci95": {
+   "auroc": [
+    0.793,
+    0.827
+   ]
+  },
+  "n": 3000,
+  "placeholder": true
+ },
+ {
+  "modelId": "gru",
+  "outcome": "circulatory",
+  "trainOn": "hirid",
+  "testOn": "hirid",
+  "auroc": 0.829,
+  "auprc": 0.344,
+  "ece": 0.057,
+  "brier": 0.099,
+  "ci95": {
+   "auroc": [
+    0.811,
+    0.847
+   ]
+  },
+  "n": 3000,
+  "placeholder": true
+ },
+ {
+  "modelId": "transformer",
+  "outcome": "circulatory",
+  "trainOn": "hirid",
+  "testOn": "hirid",
+  "auroc": 0.841,
+  "auprc": 0.355,
+  "ece": 0.071,
+  "brier": 0.093,
+  "ci95": {
+   "auroc": [
+    0.823,
+    0.859
+   ]
+  },
+  "n": 3000,
+  "placeholder": true
+ },
+ {
+  "modelId": "lr",
+  "outcome": "circulatory",
+  "trainOn": "amsterdamumcdb",
+  "testOn": "amsterdamumcdb",
+  "auroc": 0.772,
+  "auprc": 0.291,
+  "ece": 0.029,
+  "brier": 0.125,
+  "ci95": {
+   "auroc": [
+    0.754,
+    0.79
+   ]
+  },
+  "n": 4000,
+  "placeholder": true
+ },
+ {
+  "modelId": "xgb",
+  "outcome": "circulatory",
+  "trainOn": "amsterdamumcdb",
+  "testOn": "amsterdamumcdb",
+  "auroc": 0.811,
+  "auprc": 0.336,
+  "ece": 0.051,
+  "brier": 0.114,
+  "ci95": {
+   "auroc": [
+    0.791,
+    0.831
+   ]
+  },
+  "n": 4000,
+  "placeholder": true
+ },
+ {
+  "modelId": "gru",
+  "outcome": "circulatory",
+  "trainOn": "amsterdamumcdb",
+  "testOn": "amsterdamumcdb",
+  "auroc": 0.827,
+  "auprc": 0.345,
+  "ece": 0.059,
+  "brier": 0.106,
+  "ci95": {
+   "auroc": [
+    0.809,
+    0.845
+   ]
+  },
+  "n": 4000,
+  "placeholder": true
+ },
+ {
+  "modelId": "transformer",
+  "outcome": "circulatory",
+  "trainOn": "amsterdamumcdb",
+  "testOn": "amsterdamumcdb",
+  "auroc": 0.838,
+  "auprc": 0.348,
+  "ece": 0.062,
+  "brier": 0.095,
+  "ci95": {
+   "auroc": [
+    0.817,
+    0.859
+   ]
+  },
+  "n": 4000,
+  "placeholder": true
+ },
+ {
+  "modelId": "lr",
+  "outcome": "respiratory",
+  "trainOn": "mimic-iv",
+  "testOn": "mimic-iv",
+  "auroc": 0.749,
+  "auprc": 0.282,
+  "ece": 0.032,
+  "brier": 0.141,
+  "ci95": {
+   "auroc": [
+    0.733,
+    0.765
+   ]
+  },
+  "n": 9000,
+  "placeholder": true
+ },
+ {
+  "modelId": "xgb",
+  "outcome": "respiratory",
+  "trainOn": "mimic-iv",
+  "testOn": "mimic-iv",
+  "auroc": 0.791,
+  "auprc": 0.311,
+  "ece": 0.054,
+  "brier": 0.116,
+  "ci95": {
+   "auroc": [
+    0.777,
+    0.805
+   ]
+  },
+  "n": 9000,
+  "placeholder": true
+ },
+ {
+  "modelId": "gru",
+  "outcome": "respiratory",
+  "trainOn": "mimic-iv",
+  "testOn": "mimic-iv",
+  "auroc": 0.813,
+  "auprc": 0.335,
+  "ece": 0.066,
+  "brier": 0.11,
+  "ci95": {
+   "auroc": [
+    0.796,
+    0.83
+   ]
+  },
+  "n": 9000,
+  "placeholder": true
+ },
+ {
+  "modelId": "transformer",
+  "outcome": "respiratory",
+  "trainOn": "mimic-iv",
+  "testOn": "mimic-iv",
+  "auroc": 0.813,
+  "auprc": 0.334,
+  "ece": 0.065,
+  "brier": 0.112,
+  "ci95": {
+   "auroc": [
+    0.797,
+    0.829
+   ]
+  },
+  "n": 9000,
+  "placeholder": true
+ },
+ {
+  "modelId": "lr",
+  "outcome": "respiratory",
+  "trainOn": "eicu",
+  "testOn": "eicu",
+  "auroc": 0.727,
+  "auprc": 0.268,
+  "ece": 0.038,
+  "brier": 0.145,
+  "ci95": {
+   "auroc": [
+    0.715,
+    0.739
+   ]
+  },
+  "n": 14000,
+  "placeholder": true
+ },
+ {
+  "modelId": "xgb",
+  "outcome": "respiratory",
+  "trainOn": "eicu",
+  "testOn": "eicu",
+  "auroc": 0.774,
+  "auprc": 0.307,
+  "ece": 0.053,
+  "brier": 0.125,
+  "ci95": {
+   "auroc": [
+    0.761,
+    0.787
+   ]
+  },
+  "n": 14000,
+  "placeholder": true
+ },
+ {
+  "modelId": "gru",
+  "outcome": "respiratory",
+  "trainOn": "eicu",
+  "testOn": "eicu",
+  "auroc": 0.791,
+  "auprc": 0.314,
+  "ece": 0.066,
+  "brier": 0.12,
+  "ci95": {
+   "auroc": [
+    0.78,
+    0.802
+   ]
+  },
+  "n": 14000,
+  "placeholder": true
+ },
+ {
+  "modelId": "transformer",
+  "outcome": "respiratory",
+  "trainOn": "eicu",
+  "testOn": "eicu",
+  "auroc": 0.811,
+  "auprc": 0.326,
+  "ece": 0.075,
+  "brier": 0.111,
+  "ci95": {
+   "auroc": [
+    0.798,
+    0.824
+   ]
+  },
+  "n": 14000,
+  "placeholder": true
+ },
+ {
+  "modelId": "lr",
+  "outcome": "respiratory",
+  "trainOn": "hirid",
+  "testOn": "hirid",
+  "auroc": 0.761,
+  "auprc": 0.282,
+  "ece": 0.027,
+  "brier": 0.132,
+  "ci95": {
+   "auroc": [
+    0.74,
+    0.782
+   ]
+  },
+  "n": 3000,
+  "placeholder": true
+ },
+ {
+  "modelId": "xgb",
+  "outcome": "respiratory",
+  "trainOn": "hirid",
+  "testOn": "hirid",
+  "auroc": 0.799,
+  "auprc": 0.322,
+  "ece": 0.046,
+  "brier": 0.119,
+  "ci95": {
+   "auroc": [
+    0.782,
+    0.816
+   ]
+  },
+  "n": 3000,
+  "placeholder": true
+ },
+ {
+  "modelId": "gru",
+  "outcome": "respiratory",
+  "trainOn": "hirid",
+  "testOn": "hirid",
+  "auroc": 0.817,
+  "auprc": 0.335,
+  "ece": 0.067,
+  "brier": 0.109,
+  "ci95": {
+   "auroc": [
+    0.798,
+    0.836
+   ]
+  },
+  "n": 3000,
+  "placeholder": true
+ },
+ {
+  "modelId": "transformer",
+  "outcome": "respiratory",
+  "trainOn": "hirid",
+  "testOn": "hirid",
+  "auroc": 0.833,
+  "auprc": 0.356,
+  "ece": 0.072,
+  "brier": 0.096,
+  "ci95": {
+   "auroc": [
+    0.814,
+    0.852
+   ]
+  },
+  "n": 3000,
+  "placeholder": true
+ },
+ {
+  "modelId": "lr",
+  "outcome": "respiratory",
+  "trainOn": "amsterdamumcdb",
+  "testOn": "amsterdamumcdb",
+  "auroc": 0.754,
+  "auprc": 0.281,
+  "ece": 0.036,
+  "brier": 0.136,
+  "ci95": {
+   "auroc": [
+    0.737,
+    0.771
+   ]
+  },
+  "n": 4000,
+  "placeholder": true
+ },
+ {
+  "modelId": "xgb",
+  "outcome": "respiratory",
+  "trainOn": "amsterdamumcdb",
+  "testOn": "amsterdamumcdb",
+  "auroc": 0.795,
+  "auprc": 0.315,
+  "ece": 0.059,
+  "brier": 0.116,
+  "ci95": {
+   "auroc": [
+    0.778,
+    0.812
+   ]
+  },
+  "n": 4000,
+  "placeholder": true
+ },
+ {
+  "modelId": "gru",
+  "outcome": "respiratory",
+  "trainOn": "amsterdamumcdb",
+  "testOn": "amsterdamumcdb",
+  "auroc": 0.809,
+  "auprc": 0.328,
+  "ece": 0.058,
+  "brier": 0.107,
+  "ci95": {
+   "auroc": [
+    0.793,
+    0.825
+   ]
+  },
+  "n": 4000,
+  "placeholder": true
+ },
+ {
+  "modelId": "transformer",
+  "outcome": "respiratory",
+  "trainOn": "amsterdamumcdb",
+  "testOn": "amsterdamumcdb",
+  "auroc": 0.813,
+  "auprc": 0.336,
+  "ece": 0.072,
+  "brier": 0.107,
+  "ci95": {
+   "auroc": [
+    0.796,
+    0.83
+   ]
+  },
+  "n": 4000,
+  "placeholder": true
+ }
+]

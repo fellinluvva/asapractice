@@ -1,0 +1,35 @@
+{
+  "label": "memo",
+  "date": "2026-12-30",
+  "runs": 5,
+  "cpuThrottling": 4,
+  "bundle": {
+    "initialRawKB": 646.2,
+    "initialGzipKB": 187.1,
+    "initialFiles": 1,
+    "recordsExtraGzipKB": 0,
+    "recordsExtraFiles": 0
+  },
+  "lighthouse": {
+    "score": 98,
+    "fcpMs": 1806,
+    "lcpMs": 1806,
+    "tbtMs": 0,
+    "speedIndexMs": 1806,
+    "cls": 0
+  },
+  "interactions": {
+    "openMs": 2325,
+    "openReactMs": 404.3,
+    "domNodes": 27512,
+    "heapMB": 14.9,
+    "keyPaintMs": 52.6,
+    "keySettledMs": 119.3,
+    "keyReactMs": 71.2,
+    "sortMs": 1137.5,
+    "sortReactMs": 16.2,
+    "selectMs": 41.7,
+    "selectReactMs": 11.2,
+    "selectRowRenders": 1
+  }
+}

@@ -38,8 +38,11 @@ const timed = (page, fn, arg) => page.evaluate(async ({ fn, arg }) => {
   new Function('arg', fn)(arg);
   await frame();
   const paint = performance.now() - t0;
-  let n = -1;
-  for (let quiet = 0; quiet < 4;) { await frame(); if (q.commits.length === n) quiet++; else { quiet = 0; n = q.commits.length; } }
+  // тишина 1,5 с без коммитов: порционный (concurrent) рендер успевает завершиться
+  for (let n = -1, since = performance.now(); performance.now() - since < 1500;) {
+    await frame();
+    if (q.commits.length !== n) { n = q.commits.length; since = performance.now(); }
+  }
   const done = q.commits.slice(from);
   return {
     paint,

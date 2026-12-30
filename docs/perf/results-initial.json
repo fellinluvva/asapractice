@@ -1,0 +1,35 @@
+{
+  "label": "initial",
+  "date": "2026-12-30",
+  "runs": 5,
+  "cpuThrottling": 4,
+  "bundle": {
+    "initialRawKB": 646,
+    "initialGzipKB": 187,
+    "initialFiles": 1,
+    "recordsExtraGzipKB": 0,
+    "recordsExtraFiles": 0
+  },
+  "lighthouse": {
+    "score": 98,
+    "fcpMs": 1807.1,
+    "lcpMs": 1807.1,
+    "tbtMs": 0,
+    "speedIndexMs": 1807.1,
+    "cls": 0
+  },
+  "interactions": {
+    "openMs": 2349,
+    "openReactMs": 408,
+    "domNodes": 27511,
+    "heapMB": 14.9,
+    "keyPaintMs": 317.9,
+    "keySettledMs": 317.9,
+    "keyReactMs": 100.4,
+    "sortMs": 1293.1,
+    "sortReactMs": 137.1,
+    "selectMs": 181.9,
+    "selectReactMs": 131.7,
+    "selectRowRenders": 2485
+  }
+}

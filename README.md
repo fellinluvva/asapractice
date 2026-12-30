@@ -6,6 +6,32 @@
 
 Стек: React 18 + TypeScript + Redux Toolkit + Vite + Recharts. Бэкенда нет: «сервер» – это функции над статическими JSON из `src/data/`.
 
+
+## Задание 2: профилирование и оптимизация
+Экран **«Реестр»** – таблица из 5000 синтетических наблюдений «пациент–час».
+
+| Версия | Как получить |
+|---|---|
+| Начальная (с проблемами) | `git checkout a2-initial` |
+| Оптимизированная | `git checkout a2-optimized` (или `main`) |
+
+Шаги оптимизации – отдельные коммиты: мемоизация → виртуализация (`react-window`) → ленивая загрузка.
+
+```bash
+node scripts/measure.mjs optimized   # Lighthouse, размеры бандла, React Profiler API; нужен Chrome
+npx vite build --mode analyze        # карта бандла: dist/stats.html
+```
+
+Результаты и снимки: `docs/perf/`. Скрипт замера добавлен вместе с начальной версией; в `main` у него более точное ожидание конца рендера, поэтому для сравнения берите `scripts/measure.mjs` из `main`, а из тегов переключайте только `src` (`git checkout a2-initial -- src`).
+
+| Метрика (медиана 5 прогонов) | До | После |
+|---|---|---|
+| Стартовый JS, gzip | 187 КБ | 75,5 КБ |
+| FCP / LCP (Lighthouse, mobile) | 1,81 с | 1,36 с |
+| Открытие реестра (CPU ×4) | 2349 мс | 947 мс |
+| Сортировка | 1293 мс | 57 мс |
+| Узлов DOM | 27 511 | 429 |
+
 ## Запуск
 
 Нужны Node.js 18+ и npm.
@@ -13,7 +39,7 @@
 ```bash
 npm install
 npm run dev      # http://localhost:5173
-npm test         # 18 модульных тестов (vitest)
+npm test         # 22 модульных теста (vitest)
 npm run build    # проверка типов + production-сборка (работает офлайн)
 npm run gen-data # пересоздать демонстрационные JSON-файлы (scripts/generate-data.mjs)
 ```
@@ -69,7 +95,7 @@ docs/             диаграммы (packages, components) и скриншот�
 | Общие хуки и сервисы | `shared/hooks` (`useLocalStorage`, `useLoadWhenIdle`), `core/api/httpClient`, `core/eventBus` |
 | Mock API, loading / success / error, предсказуемые обновления | `core/api/mockServer` над JSON, статусы в slices, `ErrorState` + «Повторить» |
 | Связь независимых компонентов | события `auth:login`, `threshold:changed`, `patient:selected`, `data:failed` через `app/wiring.ts` |
-| Тесты | 18 тестов (`npm test`) |
+| Тесты | 22 теста (`npm test`) |
 
 ## Сценарий демонстрации
 0. **Вход и профиль** – войдите (данные подставлены), измените имя в профиле, выйдите и войдите снова: приветствие в уведомлениях использует новое имя.

@@ -55,3 +55,8 @@ input,select{padding:8px 10px;border:1px solid var(--line);border-radius:8px;bac
 @media(max-width:900px){.grid4{grid-template-columns:repeat(2,1fr)}.kpis{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.grid4{grid-template-columns:1fr}.top nav{flex-wrap:wrap}}
 .center{min-height:100vh;display:grid;place-items:center;padding:20px}.center .card{width:360px;max-width:100%}.form{display:flex;flex-direction:column;gap:12px}label{display:flex;flex-direction:column;gap:4px;font-size:14px}
+
+.grid{font-size:13px}.tr{display:grid;grid-template-columns:1fr 1fr 1.5fr .6fr repeat(6,.8fr);height:32px;align-items:center;gap:6px;padding:0 8px;border-bottom:1px solid var(--line);cursor:pointer;white-space:nowrap}
+.tr.th{font-weight:600;cursor:default}.th button{all:unset;cursor:pointer}.th button:focus-visible{outline:2px solid var(--accent)}
+.tr.sel{background:color-mix(in srgb,var(--accent) 18%,transparent)}.tr .hi{color:var(--danger);font-weight:600}
+.tbody{max-height:520px;overflow:auto}.chart-box{min-height:180px}

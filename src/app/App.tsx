@@ -1,4 +1,4 @@
-import { Suspense, lazy, useEffect } from 'react';
+import { Suspense, useEffect } from 'react';
 import { HashRouter, NavLink, Navigate, Route, Routes } from 'react-router-dom';
 import { LoginContainer, ProfilePage } from '@/features/auth';
 import { useAppSelector } from './hooks';
@@ -9,12 +9,14 @@ import { OUTCOME_LABEL } from '@/core/labels';
 import type { Outcome } from '@/core/types';
 import { Segmented, Spinner } from '@/shared/ui';
 
-// Ленивая загрузка на уровне маршрутов: каждая функция – отдельный чанк.
-const Overview = lazy(() => import('@/features/datasets').then((m) => ({ default: m.DatasetsContainer })));
-const Models = lazy(() => import('@/features/models').then((m) => ({ default: m.ModelsContainer })));
-const Calibration = lazy(() => import('@/features/calibration').then((m) => ({ default: m.CalibrationContainer })));
-const Patients = lazy(() => import('@/features/patients').then((m) => ({ default: m.PatientsContainer })));
-const Settings = lazy(() => import('@/features/settings').then((m) => ({ default: m.SettingsPage })));
+// НАЧАЛЬНАЯ версия (задание 2): все экраны попадают в один стартовый бандл.
+import { DatasetsContainer as Overview } from '@/features/datasets';
+import { ModelsContainer as Models } from '@/features/models';
+import { CalibrationContainer as Calibration } from '@/features/calibration';
+import { PatientsContainer as Patients } from '@/features/patients';
+import { SettingsPage as Settings } from '@/features/settings';
+import { RecordsContainer as Records } from '@/features/records';
+import { Measured } from '@/shared/perf';
 
 export default function App() {
   const { theme, toggle } = useTheme();
@@ -29,7 +31,7 @@ export default function App() {
         <b className="logo">◆ ICU Early Warning</b>
         <nav>
           <NavLink to="/overview">Обзор</NavLink><NavLink to="/models">Модели</NavLink>
-          <NavLink to="/calibration">Калибровка и тревоги</NavLink><NavLink to="/patients">Демо-пациент</NavLink><NavLink to="/settings">Настройки</NavLink><NavLink to="/profile">{user.name}</NavLink>
+          <NavLink to="/calibration">Калибровка и тревоги</NavLink><NavLink to="/patients">Демо-пациент</NavLink><NavLink to="/records">Реестр</NavLink><NavLink to="/settings">Настройки</NavLink><NavLink to="/profile">{user.name}</NavLink>
         </nav>
         <div className="row">
           <Segmented<Outcome> label="Исход" value={outcome} onChange={setOutcome}
@@ -44,6 +46,7 @@ export default function App() {
             <Route path="/models" element={<Models />} />
             <Route path="/calibration" element={<Calibration />} />
             <Route path="/patients" element={<Patients />} />
+            <Route path="/records" element={<Measured id="records"><Records /></Measured>} />
             <Route path="/settings" element={<Settings />} />
             <Route path="/profile" element={<ProfilePage />} />
             <Route path="*" element={<Navigate to="/overview" replace />} />

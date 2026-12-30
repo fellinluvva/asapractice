@@ -5,6 +5,11 @@ export type RequestStatus = 'idle' | 'loading' | 'succeeded' | 'failed';
 
 export interface User { id: string; name: string; email: string; role: string; }
 
+export interface ObservationRecord {
+  id: string; patientId: string; dataset: DatasetId; outcome: Outcome; hour: number;
+  hr: number; map: number; spo2: number; rr: number; lactate: number; risk: number;
+}
+
 export interface Dataset {
   id: DatasetId; name: string; version: string; origin: string;
   patients: number; features: number; circulatoryRate: number; respiratoryRate: number;

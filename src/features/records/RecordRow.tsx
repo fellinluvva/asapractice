@@ -4,7 +4,7 @@ import type { ObservationRecord } from '@/core/types';
 import { countRender } from '@/shared/perf';
 import { ALARM } from './logic';
 
-interface Props { record: ObservationRecord; selected: boolean; onSelect: (id: string) => void; style?: CSSProperties; }
+interface Props { record: ObservationRecord; selected: boolean; onSelect: (id: string) => void; style: CSSProperties; }
 
 /** React.memo: строка перерисовывается только при изменении своих пропсов. */
 export const RecordRow = memo(function RecordRow({ record: r, selected, onSelect, style }: Props) {

@@ -6,7 +6,7 @@ import { useOutcome } from '@/shared/filters/OutcomeContext';
 import { pct } from '@/core/labels';
 import { COLUMNS, computeStats, filterRecords, sortRecords, type Sort, type SortKey } from './logic';
 import { fetchRecords } from './recordsSlice';
-import { RecordRow } from './RecordRow';
+import { RecordsTable } from './RecordsTable';
 import RiskHistogram from './RiskHistogram';
 
 
@@ -47,7 +47,7 @@ export function RecordsContainer() {
               <button key={c.key} type="button" onClick={() => toggleSort(c.key)}>{c.label}{sort.key === c.key ? (sort.dir === 1 ? ' ▲' : ' ▼') : ''}</button>
             ))}
           </div>
-          {rows.length === 0 ? <EmptyState /> : <div className="tbody">{rows.map((r) => <RecordRow key={r.id} record={r} selected={r.id === selected} onSelect={onSelect} />)}</div>}
+          {rows.length === 0 ? <EmptyState /> : <div className="tbody"><RecordsTable rows={rows} selected={selected} onSelect={onSelect} /></div>}
         </div>
       </Card>
     </div>

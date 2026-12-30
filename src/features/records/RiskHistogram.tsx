@@ -1,6 +1,8 @@
+import { memo } from 'react';
 import { Bar, BarChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts';
 
-export default function RiskHistogram({ bins }: { bins: { bin: string; count: number }[] }) {
+/** memo: график не перерисовывается при выделении строки и сортировке. */
+export default memo(function RiskHistogram({ bins }: { bins: { bin: string; count: number }[] }) {
   return (
     <ResponsiveContainer width="100%" height={180}>
       <BarChart data={bins}>
@@ -10,4 +12,4 @@ export default function RiskHistogram({ bins }: { bins: { bin: string; count: nu
       </BarChart>
     </ResponsiveContainer>
   );
-}
+});

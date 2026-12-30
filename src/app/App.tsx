@@ -1,4 +1,4 @@
-import { Suspense, useEffect } from 'react';
+import { Suspense, lazy, useEffect } from 'react';
 import { HashRouter, NavLink, Navigate, Route, Routes } from 'react-router-dom';
 import { LoginContainer, ProfilePage } from '@/features/auth';
 import { useAppSelector } from './hooks';
@@ -9,14 +9,15 @@ import { OUTCOME_LABEL } from '@/core/labels';
 import type { Outcome } from '@/core/types';
 import { Segmented, Spinner } from '@/shared/ui';
 
-// НАЧАЛЬНАЯ версия (задание 2): все экраны попадают в один стартовый бандл.
-import { DatasetsContainer as Overview } from '@/features/datasets';
-import { ModelsContainer as Models } from '@/features/models';
-import { CalibrationContainer as Calibration } from '@/features/calibration';
-import { PatientsContainer as Patients } from '@/features/patients';
-import { SettingsPage as Settings } from '@/features/settings';
-import { RecordsContainer as Records } from '@/features/records';
 import { Measured } from '@/shared/perf';
+
+// Ленивая загрузка на уровне маршрутов: каждая функция – отдельный чанк.
+const Overview = lazy(() => import('@/features/datasets').then((m) => ({ default: m.DatasetsContainer })));
+const Models = lazy(() => import('@/features/models').then((m) => ({ default: m.ModelsContainer })));
+const Calibration = lazy(() => import('@/features/calibration').then((m) => ({ default: m.CalibrationContainer })));
+const Patients = lazy(() => import('@/features/patients').then((m) => ({ default: m.PatientsContainer })));
+const Settings = lazy(() => import('@/features/settings').then((m) => ({ default: m.SettingsPage })));
+const Records = lazy(() => import('@/features/records/RecordsContainer').then((m) => ({ default: m.RecordsContainer })));
 
 export default function App() {
   const { theme, toggle } = useTheme();

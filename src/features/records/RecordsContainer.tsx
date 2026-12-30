@@ -1,4 +1,4 @@
-import { useCallback, useDeferredValue, useMemo, useState } from 'react';
+import { Suspense, lazy, useCallback, useDeferredValue, useMemo, useState } from 'react';
 import { useAppDispatch, useAppSelector } from '@/app/hooks';
 import { Card, EmptyState, ErrorState, Spinner } from '@/shared/ui';
 import { useLoadWhenIdle } from '@/shared/hooks/useLoadWhenIdle';
@@ -7,8 +7,9 @@ import { pct } from '@/core/labels';
 import { COLUMNS, computeStats, filterRecords, sortRecords, type Sort, type SortKey } from './logic';
 import { fetchRecords } from './recordsSlice';
 import { RecordsTable } from './RecordsTable';
-import RiskHistogram from './RiskHistogram';
 
+// Ленивая загрузка на уровне компонента: библиотека графиков не блокирует таблицу.
+const RiskHistogram = lazy(() => import('./RiskHistogram'));
 
 export function RecordsContainer() {
   const dispatch = useAppDispatch();
@@ -38,7 +39,7 @@ export function RecordsContainer() {
           <input aria-label="Поиск" placeholder="Поиск: запись, пациент, база" value={query} onChange={(e) => setQuery(e.target.value)} />
           <span className="muted">Найдено: <b>{stats.count}</b> из {items.length} · средний риск <b>{pct(stats.meanRisk)}</b> · тревог <b>{stats.alarms}</b></span>
         </div>
-        <div className="chart-box"><RiskHistogram bins={stats.bins} /></div>
+        <div className="chart-box"><Suspense fallback={<Spinner label="Загружаем график…" />}><RiskHistogram bins={stats.bins} /></Suspense></div>
       </Card>
       <Card>
         <div className="grid" role="table">
